@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Vira 👋
 
-<!--
-**ViraBuilds/ViraBuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a builder. I make small, useful things with AI — simple websites for small businesses and small tools that do one job well.
 
-Here are some ideas to get you started:
+I work in English and Persian, and I like building things that are free or cheap to run.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- **MVP websites for small businesses** — a simple, fast one-page website for a barber, a salon, a plumber, a café — built as a free preview first, then made live. → [mvp-website-starter](https://github.com/ViraBuilds/mvp-website-starter)
+- **Shorts music generator** — a Python script that synthesises upbeat chiptune loops for short videos. No copyrighted audio, no licence fees — every note is generated from scratch. → [shorts-music-generator](https://github.com/ViraBuilds/shorts-music-generator)
+- **This portfolio** — my personal site, plain static HTML/CSS/JS, deployed on GitHub Pages. → [vira-portfolio](https://github.com/ViraBuilds/vira-portfolio)
+
+## How I work
+
+I find a small business with no website or a weak one, build a demo site as a free preview, and only then write to the owner — with the preview link in the first line. No cold promises, something to look at.
+
+I'm an AI-assisted builder: I use AI tools to design and write code, and I check and test what they produce before I ship it. Everything here is real work — but nothing here is exaggerated either. No fake clients, no fake numbers.
+
+## Contact
+
+- 📧 viramanganew@gmail.com
+- 🌐 [My portfolio](https://virabuilds.github.io/vira-portfolio/) — my personal site (GitHub Pages; if the link is not live yet, the code is at [ViraBuilds/vira-portfolio](https://github.com/ViraBuilds/vira-portfolio))
+
+If you want a simple website for your business, or a small tool built, email me and tell me what you need. I reply to every message.

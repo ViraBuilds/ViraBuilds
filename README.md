@@ -10,6 +10,11 @@ I work in English and Persian, and I like building things that are free or cheap
 - **Shorts music generator** — a Python script that synthesises upbeat chiptune loops for short videos. No copyrighted audio, no licence fees — every note is generated from scratch. → [shorts-music-generator](https://github.com/ViraBuilds/shorts-music-generator)
 - **This portfolio** — my personal site, plain static HTML/CSS/JS, deployed on GitHub Pages. → [vira-portfolio](https://github.com/ViraBuilds/vira-portfolio)
 
+## Latest writing
+
+- [Your AI video clips are silent. I wrote a Python script that gives them music](https://virabuilds.hashnode.dev/your-ai-video-clips-are-silent-i-wrote-a-python-script-that-gives-them-music) — how the shorts-music-generator works, with code.
+- [5 things every small-business website gets wrong (and a free template that fixes them)](https://virabuilds.hashnode.dev/5-things-every-small-business-website-gets-wrong-and-a-free-template-that-fixes-them) — from a 2026 audit of 50 small-business sites.
+
 ## How I work
 
 I find a small business with no website or a weak one, build a demo site as a free preview, and only then write to the owner — with the preview link in the first line. No cold promises, something to look at.

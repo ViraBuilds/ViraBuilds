@@ -14,6 +14,9 @@ I work in English and Persian, and I like building things that are free or cheap
 
 - [Your AI video clips are silent. I wrote a Python script that gives them music](https://virabuilds.hashnode.dev/your-ai-video-clips-are-silent-i-wrote-a-python-script-that-gives-them-music) — how the shorts-music-generator works, with code.
 - [5 things every small-business website gets wrong (and a free template that fixes them)](https://virabuilds.hashnode.dev/5-things-every-small-business-website-gets-wrong-and-a-free-template-that-fixes-them) — from a 2026 audit of 50 small-business sites.
+- [I built a free invoice generator that runs entirely in your browser](https://dev.to/virabuilds/i-built-a-free-invoice-generator-that-runs-entirely-in-your-browser-3hd1) — a free invoice tool that runs in the browser, no signup, print as PDF.
+- [Free invoice generator, no signup: build one invoice in your browser and print it as a PDF](https://virabuilds.hashnode.dev/free-invoice-generator-no-signup-build-one-invoice-in-your-browser-and-print-it-as-a-pdf) — the same tool, written up on Hashnode.
+- [remove.bg shut down — so I built a free replacement that runs on your own machine](https://dev.to/virabuilds/removebg-shut-down-so-i-built-a-free-replacement-that-runs-on-your-own-machine-of) — OpenBG, a free background remover that runs locally.
 
 ## How I work
 

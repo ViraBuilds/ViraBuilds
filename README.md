@@ -12,6 +12,10 @@ I work in English and Persian, and I like building things that are free or cheap
 
 ## Latest writing
 
+- [I built a free QR + UTM + chat-link toolkit that runs entirely in your browser](https://dev.to/virabuilds/i-built-a-free-qr-utm-chat-link-toolkit-that-runs-entirely-in-your-browser-3cb) — a free QR, UTM and chat-link toolkit that runs in the browser, no signup.
+- [I built a free QR + UTM + chat-link toolkit that runs entirely in your browser](https://virabuilds.hashnode.dev/i-built-a-free-qr-utm-chat-link-toolkit-that-runs-entirely-in-your-browser) — the same tool, written up on Hashnode.
+- [ElevenLabs gives you 10 free minutes a month. I built a free voiceover studio that runs on your own machine](https://dev.to/virabuilds/elevenlabs-gives-you-10-free-minutes-a-month-i-built-a-free-voiceover-studio-that-runs-on-your-own-112n) — a free voiceover studio that runs on your own machine.
+- [Your voiceovers don't need to leave your computer — free text-to-speech that runs locally](https://virabuilds.hashnode.dev/your-voiceovers-don-t-need-to-leave-your-computer-free-text-to-speech-that-runs-locally) — the same tool, written up on Hashnode.
 - [Your AI video clips are silent. I wrote a Python script that gives them music](https://virabuilds.hashnode.dev/your-ai-video-clips-are-silent-i-wrote-a-python-script-that-gives-them-music) — how the shorts-music-generator works, with code.
 - [5 things every small-business website gets wrong (and a free template that fixes them)](https://virabuilds.hashnode.dev/5-things-every-small-business-website-gets-wrong-and-a-free-template-that-fixes-them) — from a 2026 audit of 50 small-business sites.
 - [I built a free invoice generator that runs entirely in your browser](https://dev.to/virabuilds/i-built-a-free-invoice-generator-that-runs-entirely-in-your-browser-3hd1) — a free invoice tool that runs in the browser, no signup, print as PDF.

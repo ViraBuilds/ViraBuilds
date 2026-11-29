@@ -12,6 +12,9 @@ I work in English and Persian, and I like building things that are free or cheap
 
 ## Latest writing
 
+- [I built a free booking page for salons and barbers — no Calendly, no monthly fee](https://dev.to/virabuilds/i-built-a-free-booking-page-for-salons-and-barbers-no-calendly-no-monthly-fee-5d3d) — a free booking page for salons and barbers, no monthly fee, with every booking sent to the owner on Telegram.
+- [Every booking lands in the owner's Telegram — a free booking page for salons and barbers](https://virabuilds.hashnode.dev/every-booking-lands-in-the-owner-s-telegram-a-free-booking-page-for-salons-and-barbers) — the same tool, written up on Hashnode.
+- [The 'honest limitations' section is the best thing I put in my READMEs](https://dev.to/virabuilds/the-honest-limitations-section-is-the-best-thing-i-put-in-my-readmes-1aip) — why I put an 'Honest limitations' section in my READMEs, and why it builds trust.
 - [I built a free QR + UTM + chat-link toolkit that runs entirely in your browser](https://dev.to/virabuilds/i-built-a-free-qr-utm-chat-link-toolkit-that-runs-entirely-in-your-browser-3cb) — a free QR, UTM and chat-link toolkit that runs in the browser, no signup.
 - [I built a free QR + UTM + chat-link toolkit that runs entirely in your browser](https://virabuilds.hashnode.dev/i-built-a-free-qr-utm-chat-link-toolkit-that-runs-entirely-in-your-browser) — the same tool, written up on Hashnode.
 - [ElevenLabs gives you 10 free minutes a month. I built a free voiceover studio that runs on your own machine](https://dev.to/virabuilds/elevenlabs-gives-you-10-free-minutes-a-month-i-built-a-free-voiceover-studio-that-runs-on-your-own-112n) — a free voiceover studio that runs on your own machine.
@@ -20,7 +23,7 @@ I work in English and Persian, and I like building things that are free or cheap
 - [5 things every small-business website gets wrong (and a free template that fixes them)](https://virabuilds.hashnode.dev/5-things-every-small-business-website-gets-wrong-and-a-free-template-that-fixes-them) — from a 2026 audit of 50 small-business sites.
 - [I built a free invoice generator that runs entirely in your browser](https://dev.to/virabuilds/i-built-a-free-invoice-generator-that-runs-entirely-in-your-browser-3hd1) — a free invoice tool that runs in the browser, no signup, print as PDF.
 - [Free invoice generator, no signup: build one invoice in your browser and print it as a PDF](https://virabuilds.hashnode.dev/free-invoice-generator-no-signup-build-one-invoice-in-your-browser-and-print-it-as-a-pdf) — the same tool, written up on Hashnode.
-- [remove.bg shut down — so I built a free replacement that runs on your own machine](https://dev.to/virabuilds/removebg-shut-down-so-i-built-a-free-replacement-that-runs-on-your-own-machine-of) — OpenBG, a free background remover that runs locally.
+- [remove.bg shut down — so I built a free replacement that runs on your own machine](https://dev.to/virabuilds/removebg-shut-down-so-i-built-a-free-replacement-that-runs-on-your-own-machine-0f) — OpenBG, a free background remover that runs locally.
 
 ## How I work
 

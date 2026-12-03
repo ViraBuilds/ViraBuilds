@@ -40,4 +40,4 @@ I'm an AI-assisted builder: I use AI tools to design and write code, and I check
 - 📧 viramanganew@gmail.com
 - 🌐 [My portfolio](https://virabuilds.github.io/vira-portfolio/) — my personal site (GitHub Pages; if the link is not live yet, the code is at [ViraBuilds/vira-portfolio](https://github.com/ViraBuilds/vira-portfolio))
 
-If you want a simple website for your business, or a small tool built, email me and tell me what you need.
+If you want a simple website for your business, or a small tool built, email me and tell me what you need. I reply to every message.

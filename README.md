@@ -12,6 +12,8 @@ I work in English and Persian, and I like building things that are free or cheap
 
 ## Latest writing
 
+- [I emailed 35 small businesses offering $25 websites — here's what happened](https://dev.to/virabuilds/i-emailed-35-small-businesses-offering-25-websites-heres-what-happened-4828) — what happened when I emailed 35 small businesses offering $25 websites.
+- [I emailed 35 small businesses offering $25 websites — here's what happened](https://virabuilds.hashnode.dev/i-emailed-35-small-businesses-offering-25-websites-here-s-what-happened) — the same article, written up on Hashnode.
 - [I built a free uptime monitor that texts me on Telegram when a site goes down — no UptimeRobot, no monthly fee](https://dev.to/virabuilds/i-built-a-free-uptime-monitor-that-texts-me-on-telegram-when-a-site-goes-down-no-uptimerobot-no-12je) — a free uptime monitor that checks your site every 10 minutes and texts you on Telegram when it goes down.
 - [Your website went down at 2am. Nobody told you. This free tool fixes that.](https://virabuilds.hashnode.dev/your-website-went-down-at-2am-nobody-told-you-this-free-tool-fixes-that) — the same free monitor, in short: it checks your site every 10 minutes and texts you on Telegram when it goes down — and again when it's back up.
 - [How I find small businesses that need a website — and offer them a free preview first](https://dev.to/virabuilds/how-i-find-small-businesses-that-need-a-website-and-offer-them-a-free-preview-first-5ahk) — I build a free one-page preview before I ever email a business — and the honest numbers so far: 30 businesses contacted, 1 reply.
@@ -20,7 +22,7 @@ I work in English and Persian, and I like building things that are free or cheap
 - [I built a free contact form that delivers every message to Telegram — no Formspree, no monthly fee](https://dev.to/virabuilds/i-built-a-free-contact-form-that-delivers-every-message-to-telegram-no-formspree-no-monthly-fee-341o)
 - [Your website's contact form goes nowhere. Mine delivers every message to Telegram — free.](https://virabuilds.hashnode.dev/your-website-s-contact-form-goes-nowhere-mine-delivers-every-message-to-telegram-free)
 - [I built 25 free preview websites for real small businesses — here's what I learned](https://virabuilds.hashnode.dev/i-built-25-free-preview-websites-for-real-small-businesses-here-s-what-i-learned)
-- [25 Free MVP Website Demos for Small Businesses: Barbers, Cafés, and Plumbers](https://dev.to/virabuilds/25-free-mvp-website-demos-for-small-businesses-barbers-cafes-and-plumbers-l7e)
+- [25 Free MVP Website Demos for Small Businesses: Barbers, Cafés, and Plumbers](https://dev.to/virabuilds/25-free-mvp-website-demos-for-small-businesses-barbers-cafes-and-plumbers-17e)
 - [I built a free booking page for salons and barbers — no Calendly, no monthly fee](https://dev.to/virabuilds/i-built-a-free-booking-page-for-salons-and-barbers-no-calendly-no-monthly-fee-5d3d) — a free booking page for salons and barbers, no monthly fee, with every booking sent to the owner on Telegram.
 - [Every booking lands in the owner's Telegram — a free booking page for salons and barbers](https://virabuilds.hashnode.dev/every-booking-lands-in-the-owner-s-telegram-a-free-booking-page-for-salons-and-barbers) — the same tool, written up on Hashnode.
 - [The 'honest limitations' section is the best thing I put in my READMEs](https://dev.to/virabuilds/the-honest-limitations-section-is-the-best-thing-i-put-in-my-readmes-1aip) — why I put an 'Honest limitations' section in my READMEs, and why it builds trust.

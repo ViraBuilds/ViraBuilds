@@ -12,6 +12,8 @@ I work in English and Persian, and I like building things that are free or cheap
 
 ## Latest writing
 
+- [Before you pay monthly for a small-business website, check these 7 things](https://dev.to/virabuilds/before-you-pay-monthly-for-a-small-business-website-check-these-7-things-57fn) — seven things to check before you pay monthly for a small-business website.
+- [What a one-page website for a barber or salon actually needs (and what it doesn't)](https://virabuilds.hashnode.dev/what-a-one-page-website-for-a-barber-or-salon-actually-needs-and-what-it-doesn-t) — what a one-page website for a barber or salon actually needs, and what it usually doesn't.
 - [I emailed 35 small businesses offering $25 websites — here's what happened](https://dev.to/virabuilds/i-emailed-35-small-businesses-offering-25-websites-heres-what-happened-4828) — what happened when I emailed 35 small businesses offering $25 websites.
 - [I emailed 35 small businesses offering $25 websites — here's what happened](https://virabuilds.hashnode.dev/i-emailed-35-small-businesses-offering-25-websites-here-s-what-happened) — the same article, written up on Hashnode.
 - [I built a free uptime monitor that texts me on Telegram when a site goes down — no UptimeRobot, no monthly fee](https://dev.to/virabuilds/i-built-a-free-uptime-monitor-that-texts-me-on-telegram-when-a-site-goes-down-no-uptimerobot-no-12je) — a free uptime monitor that checks your site every 10 minutes and texts you on Telegram when it goes down.

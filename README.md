@@ -12,6 +12,8 @@ I work in English and Persian, and I like building things that are free or cheap
 
 ## Latest writing
 
+- [Freelancers send quotes before invoices. Why is that locked inside a subscription? I built a free quote maker](https://dev.to/virabuilds/freelancers-send-quotes-before-invoices-why-is-that-locked-inside-a-subscription-i-built-a-free-43gb) — a free quote generator for sending estimates before the invoice, without a subscription.
+- [I built a free quote maker that lives in a URL — estimates without the subscription](https://virabuilds.hashnode.dev/i-built-a-free-quote-maker-that-lives-in-a-url-estimates-without-the-subscription) — the same article, written up on Hashnode.
 - [Before you pay monthly for a small-business website, check these 7 things](https://dev.to/virabuilds/before-you-pay-monthly-for-a-small-business-website-check-these-7-things-57fn) — seven things to check before you pay monthly for a small-business website.
 - [What a one-page website for a barber or salon actually needs (and what it doesn't)](https://virabuilds.hashnode.dev/what-a-one-page-website-for-a-barber-or-salon-actually-needs-and-what-it-doesn-t) — what a one-page website for a barber or salon actually needs, and what it usually doesn't.
 - [I emailed 35 small businesses offering $25 websites — here's what happened](https://dev.to/virabuilds/i-emailed-35-small-businesses-offering-25-websites-heres-what-happened-4828) — what happened when I emailed 35 small businesses offering $25 websites.

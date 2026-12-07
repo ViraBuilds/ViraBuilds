@@ -12,6 +12,9 @@ I work in English and Persian, and I like building things that are free or cheap
 
 ## Latest writing
 
+- [Linktree charges $17/mo to remove its logo. I built a free link-in-bio page you actually own](https://dev.to/virabuilds/linktree-charges-17mo-to-remove-its-logo-i-built-a-free-link-in-bio-page-you-actually-own-288c)
+- [Your link-in-bio page should be a file you own, not a rental](https://virabuilds.hashnode.dev/your-link-in-bio-page-should-be-a-file-you-own-not-a-rental)
+- [Quote or invoice? When freelancers should send which (and two free tools for both)](https://dev.to/virabuilds/quote-or-invoice-when-freelancers-should-send-which-and-two-free-tools-for-both-1cha)
 - [Freelancers send quotes before invoices. Why is that locked inside a subscription? I built a free quote maker](https://dev.to/virabuilds/freelancers-send-quotes-before-invoices-why-is-that-locked-inside-a-subscription-i-built-a-free-43gb) — a free quote generator for sending estimates before the invoice, without a subscription.
 - [I built a free quote maker that lives in a URL — estimates without the subscription](https://virabuilds.hashnode.dev/i-built-a-free-quote-maker-that-lives-in-a-url-estimates-without-the-subscription) — the same article, written up on Hashnode.
 - [Before you pay monthly for a small-business website, check these 7 things](https://dev.to/virabuilds/before-you-pay-monthly-for-a-small-business-website-check-these-7-things-57fn) — seven things to check before you pay monthly for a small-business website.

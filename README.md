@@ -12,6 +12,9 @@ I work in English and Persian, and I like building things that are free or cheap
 
 ## Latest writing
 
+- [I built a free FAQ chat widget that refuses to invent answers](https://dev.to/virabuilds/i-built-a-free-faq-chat-widget-that-refuses-to-invent-answers-e3o)
+- [Your website chat should say "I don't know" more often](https://virabuilds.hashnode.dev/your-website-chat-should-say-i-don-t-know-more-often) — the same article, written up on Hashnode.
+- [What building a free tool almost every day taught me about finishing small software](https://dev.to/virabuilds/what-building-a-free-tool-almost-every-day-taught-me-about-finishing-small-software-2nn4)
 - [Linktree charges $17/mo to remove its logo. I built a free link-in-bio page you actually own](https://dev.to/virabuilds/linktree-charges-17mo-to-remove-its-logo-i-built-a-free-link-in-bio-page-you-actually-own-288c)
 - [Your link-in-bio page should be a file you own, not a rental](https://virabuilds.hashnode.dev/your-link-in-bio-page-should-be-a-file-you-own-not-a-rental)
 - [Quote or invoice? When freelancers should send which (and two free tools for both)](https://dev.to/virabuilds/quote-or-invoice-when-freelancers-should-send-which-and-two-free-tools-for-both-1cha)

@@ -12,6 +12,7 @@ I work in English and Persian, and I like building things that are free or cheap
 
 ## Latest writing
 
+- [Print-ready QR codes: the quiet zone, contrast, and test-scan checks people skip](https://dev.to/virabuilds/print-ready-qr-codes-the-quiet-zone-contrast-and-test-scan-checks-people-skip-3ekb)
 - [I built a free FAQ chat widget that refuses to invent answers](https://dev.to/virabuilds/i-built-a-free-faq-chat-widget-that-refuses-to-invent-answers-e3o)
 - [Your website chat should say "I don't know" more often](https://virabuilds.hashnode.dev/your-website-chat-should-say-i-don-t-know-more-often) — the same article, written up on Hashnode.
 - [What building a free tool almost every day taught me about finishing small software](https://dev.to/virabuilds/what-building-a-free-tool-almost-every-day-taught-me-about-finishing-small-software-2nn4)

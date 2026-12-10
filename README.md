@@ -12,6 +12,11 @@ I work in English and Persian, and I like building things that are free or cheap
 
 ## Latest writing
 
+- [I built a free toolbox for small businesses — invoices, price lists, quotes, bookings and more, no signup](https://dev.to/virabuilds/i-built-a-free-toolbox-for-small-businesses-invoices-price-lists-quotes-bookings-and-more-no-3l0p)
+- [A free toolbox for small businesses: invoices, quotes, price lists and bookings — no signup, no monthly fee](https://virabuilds.hashnode.dev/a-free-toolbox-for-small-businesses-invoices-quotes-price-lists-and-bookings-no-signup-no-monthly-fee) — the same article, written up on Hashnode.
+- [Mem goes read-only Dec 18 — check your export actually worked before it's too late](https://dev.to/virabuilds/mem-goes-read-only-dec-18-check-your-export-actually-worked-before-its-too-late-125)
+- [Mem goes read-only Dec 18 — check your export actually worked before it's too late](https://virabuilds.hashnode.dev/mem-goes-read-only-dec-18-check-your-export-actually-worked-before-it-s-too-late) — the same article, written up on Hashnode.
+- [Your menu QR code won't scan? Check the quiet zone before you reprint](https://virabuilds.hashnode.dev/your-menu-qr-code-won-t-scan-check-the-quiet-zone-before-you-reprint)
 - [Print-ready QR codes: the quiet zone, contrast, and test-scan checks people skip](https://dev.to/virabuilds/print-ready-qr-codes-the-quiet-zone-contrast-and-test-scan-checks-people-skip-3ekb)
 - [I built a free FAQ chat widget that refuses to invent answers](https://dev.to/virabuilds/i-built-a-free-faq-chat-widget-that-refuses-to-invent-answers-e3o)
 - [Your website chat should say "I don't know" more often](https://virabuilds.hashnode.dev/your-website-chat-should-say-i-don-t-know-more-often) — the same article, written up on Hashnode.

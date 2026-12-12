@@ -12,6 +12,7 @@ I work in English and Persian, and I like building things that are free or cheap
 
 ## Latest writing
 
+- [Before you build a one-page website, prepare these 7 things first](https://dev.to/virabuilds/before-you-build-a-one-page-website-prepare-these-7-things-first-4n73)
 - [Your opening hours are wrong somewhere: a 15-minute consistency check for small businesses](https://virabuilds.hashnode.dev/your-opening-hours-are-wrong-somewhere-a-15-minute-consistency-check-for-small-businesses)
 - [Test your small business website on your phone in 10 minutes: a practical checklist](https://dev.to/virabuilds/test-your-small-business-website-on-your-phone-in-10-minutes-a-practical-checklist-3knf)
 - [I built a free toolbox for small businesses — invoices, price lists, quotes, bookings and more, no signup](https://dev.to/virabuilds/i-built-a-free-toolbox-for-small-businesses-invoices-price-lists-quotes-bookings-and-more-no-3l0p)

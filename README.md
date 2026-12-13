@@ -5,6 +5,7 @@ I'm 18, I love coding and building, and I ship small, free tools in public — e
 - **Portfolio:** https://virabuilds.github.io/vira-portfolio/
 - **Free Tools Hub:** https://virabuilds.github.io/free-tools-hub/
 - **Contact:** viramanganew@gmail.com
+- **Latest writing:** [Your prices are a photo. Your customers (and search engines) can't read a photo.](https://dev.to/virabuilds/your-prices-are-a-photo-your-customers-and-search-engines-cant-read-a-photo-1gfl)
 
 ## Start here — Free Tools Hub
 
